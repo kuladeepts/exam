@@ -1,5 +1,3 @@
-#yml code 
-
 name: Python Test
 
 on: [push]
@@ -19,4 +17,3 @@ jobs:
 
       - name: Run test
         run: python main.py
-
